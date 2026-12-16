@@ -271,3 +271,122 @@ figcaption {
   .produk-cta-box { flex-direction: column; text-align: center; }
   .produk-cta-imgs { justify-content: center; }
 }
+
+/* =============================================
+   KOMPONEN TAMBAHAN – Artikel Detail
+   ============================================= */
+
+/* ── COMPARE TABLE ── */
+.compare-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 20px 0 28px;
+}
+.compare-col {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-200);
+}
+.compare-header {
+  padding: 16px 18px;
+  display: flex; align-items: center; gap: 10px;
+}
+.compare-header span { font-size: 28px; }
+.compare-header strong { font-size: 15px; color: var(--green-dark); }
+.compare-list {
+  list-style: none;
+  padding: 14px 18px 18px;
+  display: flex; flex-direction: column; gap: 8px;
+  background: var(--white);
+}
+.compare-list li {
+  font-size: 13.5px; color: var(--gray-600);
+  font-family: 'Poppins', sans-serif;
+}
+@media (max-width: 600px) {
+  .compare-table { grid-template-columns: 1fr; }
+}
+
+/* ── FROZEN PRODUK GRID ── */
+.frozen-produk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 20px 0 32px;
+}
+.frozen-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  border: 1px solid var(--gray-200);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.frozen-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.frozen-card-img {
+  height: 120px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 52px;
+  position: relative;
+}
+.frozen-card-body { padding: 16px 18px; position: relative; }
+.frozen-card-body h3 {
+  font-size: 15px; font-weight: 700; color: var(--green-dark);
+  margin-bottom: 8px;
+}
+.frozen-card-body p {
+  font-size: 13px; color: var(--gray-600);
+  font-family: 'Poppins', sans-serif; line-height: 1.6;
+  margin-bottom: 10px;
+}
+.frozen-feat {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.frozen-feat li {
+  font-size: 12px; color: var(--green-light);
+  font-family: 'Poppins', sans-serif; font-weight: 500;
+}
+.frozen-badge {
+  display: inline-block;
+  background: var(--gold); color: var(--green-dark);
+  font-size: 9px; font-weight: 700; letter-spacing: 1.5px;
+  text-transform: uppercase; padding: 2px 8px; border-radius: 50px;
+  margin-bottom: 6px;
+}
+.frozen-badge--gold { background: var(--gold-light); }
+.frozen-badge--blue { background: #4dd0e1; color: #0d3b2e; }
+
+/* ── MENU INSPIRASI GRID ── */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 20px 0 28px;
+}
+.menu-item {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+  border-top: 3px solid var(--gold);
+  text-align: center;
+}
+.menu-emoji { display: block; font-size: 36px; margin-bottom: 8px; }
+.menu-item strong {
+  display: block; font-size: 13px; font-weight: 700;
+  color: var(--green-dark); margin-bottom: 6px;
+}
+.menu-item p { font-size: 11.5px; color: var(--gray-600); line-height: 1.55; }
+
+/* ── FIGURE FALLBACK untuk tiap produk ── */
+.figure-fallback-abon { background: linear-gradient(135deg,#fff0e0,#ffd6a0); }
+.figure-fallback-abon::before { content: '🥩'; font-size: 80px; }
+.figure-fallback-karak { background: linear-gradient(135deg,#faf5e4,#ede0b5); }
+.figure-fallback-karak::before { content: '🫓'; font-size: 80px; }
+.figure-fallback-bolu { background: linear-gradient(135deg,#fff8f0,#ffe0b2); }
+.figure-fallback-bolu::before { content: '🧁'; font-size: 80px; }
+.figure-fallback-ikan { background: linear-gradient(135deg,#e0f7fa,#80deea); }
+.figure-fallback-ikan::before { content: '🐠'; font-size: 80px; }
