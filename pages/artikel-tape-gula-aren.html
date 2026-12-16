@@ -69,10 +69,11 @@
       <!-- ── GAMBAR 1: TAPE ── -->
       <figure class="artikel-figure artikel-figure--wide">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Tape_Bondowoso.jpg/1024px-Tape_Bondowoso.jpg"
+          src="../assets/images/tape-mentega.jpg"
+          data-fallback="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Tape_Bondowoso.jpg/1024px-Tape_Bondowoso.jpg"
           alt="Tape singkong manis Bondowoso — tekstur legit dan lembut hasil fermentasi alami"
           loading="lazy"
-          onerror="this.onerror=null; this.closest('figure').classList.add('figure-fallback');"
+          onerror="if(this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         />
         <figcaption>
           Tape singkong segar dengan tekstur legit khas hasil fermentasi alami.
@@ -175,10 +176,11 @@
       <!-- ── GAMBAR 2: GULA AREN ── -->
       <figure class="artikel-figure">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Gula_aren.JPG/800px-Gula_aren.JPG"
+          src="../assets/images/gula-aren.jpg"
+          data-fallback="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Gula_aren.JPG/800px-Gula_aren.JPG"
           alt="Gula aren asli dari Tomohon, Sulawesi Utara — bulatan coklat pekat dengan aroma karamel khas"
           loading="lazy"
-          onerror="this.onerror=null; this.closest('figure').classList.add('figure-fallback');"
+          onerror="if(this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         />
         <figcaption>
           Gula aren asli dari Tomohon, Sulawesi Utara — warna coklat pekat dengan aroma karamel alami.

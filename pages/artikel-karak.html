@@ -62,10 +62,11 @@
 
       <figure class="artikel-figure artikel-figure--wide">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Kerupuk_puli_kerupuk_lempeng.JPG/1024px-Kerupuk_puli_kerupuk_lempeng.JPG"
+          src="../assets/images/karak.jpg"
+          data-fallback="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Kerupuk_puli_kerupuk_lempeng.JPG/1024px-Kerupuk_puli_kerupuk_lempeng.JPG"
           alt="Kerupuk puli atau kerupuk lempeng — kerupuk nasi tradisional Jawa yang sedang dijemur di bawah sinar matahari"
           loading="lazy"
-          onerror="this.onerror=null; this.closest('figure').classList.add('figure-fallback-karak');"
+          onerror="if(this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         />
         <figcaption>
           Kerupuk puli (kerupuk nasi/karak) sedang dijemur di bawah sinar matahari — tahap krusial yang menentukan kerenyahan akhir.

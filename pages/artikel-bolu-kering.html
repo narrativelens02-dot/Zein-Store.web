@@ -62,10 +62,11 @@
 
       <figure class="artikel-figure artikel-figure--wide">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Kue_kering_Idul_Fitri.JPG/1024px-Kue_kering_Idul_Fitri.JPG"
-          alt="Kue kering aneka bentuk dan warna untuk sajian Idul Fitri — tampilan mewah dari bahan-bahan sederhana"
+          src="../assets/images/bolu-kering.jpg"
+          data-fallback="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Kue_kering_Idul_Fitri.JPG/1024px-Kue_kering_Idul_Fitri.JPG"
+          alt="Kue kering aneka bentuk dan warna untuk sajian Idul Fitri"
           loading="lazy"
-          onerror="this.onerror=null; this.closest('figure').classList.add('figure-fallback-bolu');"
+          onerror="if(this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         />
         <figcaption>
           Kue kering tradisional Indonesia — aneka bentuk dan rasa untuk merayakan setiap momen istimewa.

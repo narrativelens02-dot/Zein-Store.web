@@ -143,10 +143,11 @@
       <!-- Gambar ikan tengiri -->
       <figure class="artikel-figure">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Narrow-barred_spanish_mackerel_%28Scomberomorus_commerson%29.jpg/1024px-Narrow-barred_spanish_mackerel_%28Scomberomorus_commerson%29.jpg"
+          src="../assets/images/ikan-tengiri.jpg"
+          data-fallback="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Narrow-barred_spanish_mackerel_%28Scomberomorus_commerson%29.jpg/1024px-Narrow-barred_spanish_mackerel_%28Scomberomorus_commerson%29.jpg"
           alt="Ikan tengiri (Scomberomorus commerson) — ikan pelagis dengan tubuh ramping dan garis-garis khas di perairan Indonesia"
           loading="lazy"
-          onerror="this.onerror=null; this.closest('figure').classList.add('figure-fallback-ikan');"
+          onerror="if(this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         />
         <figcaption>
           Ikan tengiri (<em>Scomberomorus commerson</em>) — ikan pelagis favorit di perairan tropis Indonesia, kaya protein dengan daging putih yang padat.

@@ -62,10 +62,11 @@
 
       <figure class="artikel-figure artikel-figure--wide">
         <img
-          src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Abon_sapi.JPG/1024px-Abon_sapi.JPG"
+          src="../assets/images/abon.jpg"
+          data-fallback="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Abon_sapi.JPG/1024px-Abon_sapi.JPG"
           alt="Abon sapi — serat daging sapi kering berwarna kecoklatan dengan tekstur lembut dan rasa gurih"
           loading="lazy"
-          onerror="this.onerror=null; this.closest('figure').classList.add('figure-fallback-abon');"
+          onerror="if(this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         />
         <figcaption>
           Abon sapi siap saji — serat halus berwarna coklat keemasan dengan aroma rempah yang khas.
