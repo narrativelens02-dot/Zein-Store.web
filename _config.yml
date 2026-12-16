@@ -1,0 +1,10 @@
+# GitHub Pages configuration – Zein Store
+title: "Zein Store"
+description: "Solusi Hemat Berbelanja — Makanan Tradisional & Frozen Food Berkualitas"
+url: "https://narrativelens02-dot.github.io"
+baseurl: "/Zein-Store.web"
+
+# Exclude files from Jekyll processing
+exclude:
+  - README.md
+  - "*.txt"

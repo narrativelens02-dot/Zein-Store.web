@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halaman Tidak Ditemukan – Zein Store</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    .notfound-wrap {
+      min-height: 80vh;
+      display: flex; align-items: center; justify-content: center;
+      padding: 48px 24px;
+    }
+    .notfound-box {
+      text-align: center; max-width: 480px;
+    }
+    .notfound-emoji { font-size: 96px; display: block; margin-bottom: 24px; }
+    .notfound-code {
+      font-size: 80px; font-weight: 800;
+      color: var(--gold); line-height: 1; margin-bottom: 8px;
+      font-family: 'Poppins', sans-serif;
+    }
+    .notfound-box h1 {
+      font-size: 24px; font-weight: 700;
+      color: var(--green-dark); margin-bottom: 12px;
+    }
+    .notfound-box p {
+      color: var(--gray-600); font-size: 15px;
+      margin-bottom: 32px; line-height: 1.7;
+    }
+    .notfound-actions {
+      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <div class="nav-logo-box">ZS</div>
+        <div class="nav-brand-text">
+          <span class="brand-name">ZEIN STORE</span>
+          <span class="brand-tagline">Solusi Hemat Berbelanja</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="artikel.html">Artikel</a></li>
+        <li><a href="pages/produk.html">Produk</a></li>
+        <li><a href="https://wa.me/62xxxxxxxxxx" class="btn-wa" target="_blank">💬 Pesan Sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="notfound-wrap">
+    <div class="notfound-box">
+      <span class="notfound-emoji">🛒</span>
+      <div class="notfound-code">404</div>
+      <h1>Halaman Tidak Ditemukan</h1>
+      <p>Sepertinya halaman yang Anda cari sudah dipindah, dihapus, atau belum tersedia. Jangan khawatir — masih banyak produk lezat yang menunggu di toko kami!</p>
+      <div class="notfound-actions">
+        <a href="index.html" class="btn-primary">🏠 Kembali ke Beranda</a>
+        <a href="artikel.html" class="btn-outline" style="color:var(--green-dark);border-color:var(--gray-200);">📰 Lihat Artikel</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo-box">ZS</div>
+        <div><strong>ZEIN STORE</strong><span>Solusi Hemat Berbelanja</span></div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="pages/produk.html">Produk</a>
+      </div>
+      <p class="footer-copy">© 2024 Zein Store — Dibuat dengan ❤️ untuk keluarga Indonesia</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

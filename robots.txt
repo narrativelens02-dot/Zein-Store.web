@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://narrativelens02-dot.github.io/Zein-Store.web/sitemap.xml
