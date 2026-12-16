@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Semua produk Zein Store – makanan tradisional, camilan, dan frozen food berkualitas dengan harga hemat." />
+  <title>Produk – Zein Store</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <div class="nav-logo-box">ZS</div>
+        <div class="nav-brand-text">
+          <span class="brand-name">ZEIN STORE</span>
+          <span class="brand-tagline">Solusi Hemat Berbelanja</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Beranda</a></li>
+        <li><a href="../artikel.html">Artikel</a></li>
+        <li><a href="produk.html" class="active">Produk</a></li>
+        <li><a href="../index.html#kontak">Kontak</a></li>
+        <li><a href="https://wa.me/62xxxxxxxxxx" class="btn-wa" target="_blank">💬 Pesan Sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="artikel-hero">
+    <span class="hero-badge">✦ Katalog Lengkap</span>
+    <h1>Semua Produk <em>Zein Store</em></h1>
+    <p>Temukan pilihan makanan tradisional dan frozen food berkualitas — halal, higienis, dan harga bersahabat.</p>
+  </section>
+
+  <!-- FILTER + GRID -->
+  <div class="section">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Semua Produk</button>
+      <button class="filter-btn" data-filter="tradisional">Makanan Tradisional</button>
+      <button class="filter-btn" data-filter="frozen">Frozen Food</button>
+      <button class="filter-btn" data-filter="seafood">Seafood</button>
+      <button class="filter-btn" data-filter="snack">Snack & Kue</button>
+    </div>
+
+    <div class="produk-page-grid">
+
+      <div class="produk-page-card" data-category="tradisional">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#fff3c4,#f7d87c)">🍞</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Camilan Tradisional</span>
+          <h4>Tape Mentega</h4>
+          <p>Tape singkong fermentasi alami dengan mentega berkualitas. Manis, gurih, dan autentik.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🌿 Alami</span>
+            <span class="produk-page-tag">Ready Eat</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="tradisional">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#3d1a00,#7c3800)">🍯</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Pemanis Alami</span>
+          <h4>Gula Aren Asli</h4>
+          <p>Indeks glikemik rendah, kaya mineral, aroma karamel alami. Tanpa campuran bahan kimia.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">💚 Healthier</span>
+            <span class="produk-page-tag">Serbaguna</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="tradisional">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#fff0e0,#ffd6a0)">🥩</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Lauk Praktis</span>
+          <h4>Abon Ayam</h4>
+          <p>Daging ayam pilihan dimasak perlahan dengan rempah. Lembut, gurih, dan tahan lama.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🐔 Ayam</span>
+            <span class="produk-page-tag">Higienis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="tradisional">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#fff0e0,#ffd6a0)">🥩</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Lauk Praktis</span>
+          <h4>Abon Sapi</h4>
+          <p>Daging sapi pilihan dengan bumbu rempah lengkap. Cocok untuk nasi, lontong, maupun roti.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🐄 Sapi</span>
+            <span class="produk-page-tag">Higienis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="snack">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#faf5e4,#ede0b5)">🫓</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Kerupuk Tradisional</span>
+          <h4>Karak Khas Solo</h4>
+          <p>Kerupuk nasi legendaris khas Solo. Renyah, ringan, cocok sebagai pelengkap soto dan gudeg.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🏙️ Khas Solo</span>
+            <span class="produk-page-tag">Warisan Budaya</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="snack">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#faf5e4,#ede0b5)">🌿</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Kerupuk Rempah</span>
+          <h4>Karak Ketumbar</h4>
+          <p>Karak dengan tambahan ketumbar pilihan. Aroma rempah khas, renyah, tanpa MSG.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🌱 Ketumbar</span>
+            <span class="produk-page-tag">Tanpa MSG</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="snack">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#fff8f0,#ffe0b2)">🧁</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Kue & Snack</span>
+          <h4>Kue Bolu Kering</h4>
+          <p>Bahan premium, telur segar, mentega pilihan. Renyah di luar, ringan di dalam. Cocok untuk hampers.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🎂 Homemade</span>
+            <span class="produk-page-tag">Hampers</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="frozen">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#e0f4ff,#b8e2f7)">🍗</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Frozen Food</span>
+          <h4>Ayam Potong Beku</h4>
+          <p>Ayam segar berkualitas, diproses higienis, dibekukan cepat. Multi potongan tersedia.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">❄️ Fresh Frozen</span>
+            <span class="produk-page-tag">HALAL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="frozen">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#e0f4ff,#b8e2f7)">🫀</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Frozen Food</span>
+          <h4>Hati Ayam</h4>
+          <p>Dibersihkan teliti, dibekukan segera. Kaya protein dan zat besi untuk menu keluarga.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">💪 Protein</span>
+            <span class="produk-page-tag">Ekonomis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="frozen">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#e0f4ff,#b8e2f7)">🫀</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Frozen Food</span>
+          <h4>Ampela Ayam</h4>
+          <p>Tekstur kenyal, kaya rasa. Cocok untuk berbagai olahan tumisan dan sate ampela.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">❄️ Fresh Frozen</span>
+            <span class="produk-page-tag">Ekonomis</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="frozen">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#fce4ec,#f48fb1)">🥩</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Frozen Food Premium</span>
+          <h4>Iga Sapi</h4>
+          <p>Sapi pilihan berkualitas, dipotong sesuai standar kuliner. Empuk, kaya rasa alami.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">⭐ Premium</span>
+            <span class="produk-page-tag">HALAL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="seafood">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#e0f7fa,#80deea)">🐟</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Seafood</span>
+          <h4>Ikan Giling</h4>
+          <p>Bahan baku ideal untuk siomay, pempek, bakso ikan. Segar, bebas pengawet.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🌊 Segar</span>
+            <span class="produk-page-tag">Tanpa Pengawet</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="produk-page-card" data-category="seafood">
+        <div class="produk-page-img" style="background:linear-gradient(135deg,#e0f7fa,#80deea)">🐠</div>
+        <div class="produk-page-body">
+          <span class="produk-page-cat">Seafood</span>
+          <h4>Ikan Tengiri</h4>
+          <p>Tangkapan segar, langsung dibekukan. Daging putih, tekstur padat, cocok untuk berbagai masakan.</p>
+          <div class="produk-page-tags">
+            <span class="produk-page-tag">🌊 Segar</span>
+            <span class="produk-page-tag">Serbaguna</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /produk-page-grid -->
+
+    <!-- CTA -->
+    <div style="margin-top:56px;">
+      <div class="cta-banner">
+        <h2>🛍️ Mau Pesan Langsung?</h2>
+        <p>Chat kami via WhatsApp — respon cepat, pelayanan ramah, pengiriman terpercaya!</p>
+        <div class="cta-form">
+          <input type="text" placeholder="Contoh: Saya mau pesan iga sapi 2kg..." />
+          <button type="button">💬 Chat WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo-box">ZS</div>
+        <div>
+          <strong>ZEIN STORE</strong>
+          <span>Solusi Hemat Berbelanja</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="../index.html">Beranda</a>
+        <a href="../artikel.html">Artikel</a>
+        <a href="produk.html">Produk</a>
+        <a href="../index.html#kontak">Kontak</a>
+      </div>
+      <p class="footer-copy">© 2024 Zein Store — Dibuat dengan ❤️ untuk keluarga Indonesia</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
